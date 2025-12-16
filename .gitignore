@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+.yarn/
+# Build outputs
+anchor/target/
+dist/
+build/
+
+.env
+
+*.env
+
+# Environment files (keep .env.example)
+.env
+*.env
+
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+NUL
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Test outputs
+coverage/
+.nyc_output/
+
+# Solana
+test-ledger/
+.anchor/
+
+# Keypairs (NEVER commit)
+*.json
+!package.json
+!Anchor.toml
+!Cargo.toml
+!scripts/*.json
+
+# Generated files
+
+# TypeScript
